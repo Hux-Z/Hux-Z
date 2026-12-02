@@ -2,9 +2,9 @@
 
 <h1>Huxley Z</h1>
 
-<strong>不懂AI，所以爱看爱用；PADI潜水教练，Base大湾区，常飞东南亚</strong>
+<strong>不懂AI，所以爱看爱用；前500强企业品牌经理，PADI潜水教练，Base大湾区，常飞东南亚</strong>
 
-<p>AI 工具与工作流 · 品牌营销策划 · 潜水教学与行程</p>
+<p>AI 工具与工作流 · 品牌营销策划 · 海外旅游行程</p>
 
 <p>
   <a href="https://huxleyz.com/">个人网站</a> ·
